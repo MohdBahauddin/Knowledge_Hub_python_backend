@@ -11,6 +11,7 @@ client = MongoClient(MONGO_URL)
 db = client["knowledge_hub"]
 
 users_collection = db["users"]
+documents_collection = db["documents"]
 
 try:
     client.admin.command("ping")
